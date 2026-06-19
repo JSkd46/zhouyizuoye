@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>自贡 · 盐都灯城</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- ========== 导航栏 ========== -->
+<nav class="navbar" id="navbar">
+  <div class="nav-logo">自贡</div>
+  <ul class="nav-links">
+    <li><a href="#hero">印象首页</a></li>
+    <li><a href="#culture">文化解码</a></li>
+    <li><a href="#visit">探访实录</a></li>
+    <li><a href="#products">风物档案</a></li>
+    <li><a href="#map">互动地图</a></li>
+  </ul>
+  <div class="nav-toggle" id="navToggle">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- ========== 版块一：印象首页 ========== -->
+<section class="hero" id="hero">
+  <video class="hero-video" autoplay muted loop playsinline poster="assets/img-hero-overlay.jpg">
+    <source src="assets/hero-video.mp4" type="video/mp4">
+  </video>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="hero-subtitle">千年盐都 · 南国灯城 · 恐龙之乡</p>
+    <h1 class="hero-title">自贡</h1>
+    <p class="hero-desc">一半是两亿年的远古低语，一半是两千年的灶火不灭</p>
+    <a href="#culture" class="hero-btn">开始探索</a>
+  </div>
+  <div class="hero-scroll">
+    <span>向下滚动</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ========== 版块二：文化解码 ========== -->
+<section class="culture" id="culture">
+  <div class="section-header">
+    <p class="section-tag">CULTURE DECODE</p>
+    <h2 class="section-title">文化解码</h2>
+    <p class="section-desc">三张名片，读懂一座城</p>
+  </div>
+
+  <div class="culture-grid">
+    <!-- 盐 -->
+    <div class="culture-card" data-aos="fade-up">
+      <div class="culture-card-img">
+        <img src="assets/img-culture-1.jpg" alt="自贡盐业">
+        <div class="culture-card-overlay"></div>
+      </div>
+      <div class="culture-card-body">
+        <span class="culture-card-number">01</span>
+        <h3>千年盐都</h3>
+        <p>自贡因盐设市，"自流井"与"贡井"合称自贡。自东汉开凿第一口盐井以来，盐业兴衰两千年。燊海井是世界第一口超千米深井，天车林立、灶房连绵的盛景，至今仍在盐业历史博物馆中回响。</p>
+        <ul class="culture-tags">
+          <li>燊海井</li>
+          <li>自流井</li>
+          <li>天车</li>
+        </ul>
+      </div>
+    </div>
+    <!-- 龙 -->
+    <div class="culture-card" data-aos="fade-up" data-aos-delay="150">
+      <div class="culture-card-img">
+        <img src="assets/img-culture-2.jpg" alt="自贡恐龙">
+        <div class="culture-card-overlay"></div>
+      </div>
+      <div class="culture-card-body">
+        <span class="culture-card-number">02</span>
+        <h3>恐龙之乡</h3>
+        <p>大山铺恐龙化石群遗址是世界上最重要的恐龙化石产地之一。自贡恐龙博物馆建在遗址之上，馆藏化石标本近万件，几乎囊括侏罗纪早中晚期所有恐龙类别，是全亚洲第一座专门性恐龙博物馆。</p>
+        <ul class="culture-tags">
+          <li>恐龙博物馆</li>
+          <li>大山铺</li>
+          <li>侏罗纪</li>
+        </ul>
+      </div>
+    </div>
+    <!-- 灯 -->
+    <div class="culture-card" data-aos="fade-up" data-aos-delay="300">
+      <div class="culture-card-img">
+        <img src="assets/img-culture-3.jpg" alt="自贡彩灯">
+        <div class="culture-card-overlay"></div>
+      </div>
+      <div class="culture-card-body">
+        <span class="culture-card-number">03</span>
+        <h3>南国灯城</h3>
+        <p>自贡灯会始于唐宋，兴于明清，盛于当代。自贡彩灯以"高大新奇美"著称，融传统扎制工艺与现代光影技术，已在全球80多个国家和地区展出，被誉为"天下第一灯"。</p>
+        <ul class="culture-tags">
+          <li>自贡灯会</li>
+          <li>彩灯工艺</li>
+          <li>非遗</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 版块三：探访实录 ========== -->
+<section class="visit" id="visit">
+  <div class="section-header light">
+    <p class="section-tag">VISIT DIARY</p>
+    <h2 class="section-title">探访实录</h2>
+    <p class="section-desc">用脚步丈量盐都的每一寸记忆</p>
+  </div>
+
+  <div class="visit-timeline">
+    <div class="visit-item">
+      <div class="visit-img">
+        <img src="assets/img-visit-1.jpg" alt="燊海井">
+      </div>
+      <div class="visit-info">
+        <span class="visit-day">第一站</span>
+        <h3>燊海井 · 千米深处的咸味</h3>
+        <p>站在世界唯一保存完好的古代超千米深井旁，听木制天车在风中吱呀。井口蒸腾的热气里，卤水的咸味穿越两百年扑面而来。依然有匠人在这里用古法熬盐，白花花的盐粒在锅里结晶，和清代没什么两样。</p>
+      </div>
+    </div>
+
+    <div class="visit-item reverse">
+      <div class="visit-img">
+        <img src="assets/img-visit-2.jpg" alt="恐龙博物馆">
+      </div>
+      <div class="visit-info">
+        <span class="visit-day">第二站</span>
+        <h3>恐龙博物馆 · 与亿年巨兽对视</h3>
+        <p>博物馆直接建在化石遗址上，脚下的玻璃地板下就是真实的发掘现场。一具完整的天府峨眉龙骨架从大厅中央拔地而起，仰头望去，20米长的脖颈几乎触及穹顶。那一刻你才会真正理解——这片土地的"居民"，远比人类古老。</p>
+      </div>
+    </div>
+
+    <div class="visit-item">
+      <div class="visit-img">
+        <img src="assets/img-visit-3.jpg" alt="自贡灯会">
+      </div>
+      <div class="visit-info">
+        <span class="visit-day">第三站</span>
+        <h3>彩灯公园 · 不夜天的人间烟火</h3>
+        <p>夜幕刚落，整座公园就被灯火点燃。三层楼高的灯组用十万件瓷器扎成，瓷器之间不用胶水全靠捆扎。这就是自贡彩灯的绝活——把日常之物变成极致之美。穿行在光影迷宫里，恍若天上宫阙落人间。</p>
+      </div>
+    </div>
+
+    <div class="visit-item reverse">
+      <div class="visit-img">
+        <img src="assets/img-visit-4.jpg" alt="仙市古镇">
+      </div>
+      <div class="visit-info">
+        <span class="visit-day">第四站</span>
+        <h3>仙市古镇 · 盐道上的时光胶囊</h3>
+        <p>曾经盐运水路上的重要驿站，如今安静得只剩沱江水声。青石板街两侧是明清建筑，木门半掩，老人在门口慢悠悠择菜。古镇没有过度商业化，时间在这里是慢的，像卤水熬盐，急不得。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 版块四：风物档案 ========== -->
+<section class="products" id="products">
+  <div class="section-header">
+    <p class="section-tag">LOCAL ARCHIVE</p>
+    <h2 class="section-title">风物档案</h2>
+    <p class="section-desc">舌尖上的自贡，手心里的盐都</p>
+  </div>
+
+  <div class="products-grid">
+    <div class="product-card">
+      <div class="product-img">
+        <img src="assets/img-product-1.jpg" alt="自贡冷吃兔">
+      </div>
+      <div class="product-body">
+        <h3>冷吃兔</h3>
+        <p>自贡人一年吃掉千万只兔，冷吃兔是灵魂。干辣椒、花椒与兔丁猛火爆炒，冷却后麻辣更甚，越嚼越香。每一块都是盐都人的豪爽。</p>
+        <span class="product-tag">非遗美食</span>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div class="product-img">
+        <img src="assets/img-product-2.jpg" alt="富顺豆花">
+      </div>
+      <div class="product-body">
+        <h3>富顺豆花</h3>
+        <p>富顺豆花的灵魂不在豆花，在蘸水。十几种调料配成秘方蘸碟，一口豆花蘸下去，鲜、辣、麻、香四味齐发，配一碗甑子饭，简单到极致便成了绝味。</p>
+        <span class="product-tag">地域名菜</span>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div class="product-img">
+        <img src="assets/img-product-3.jpg" alt="自贡井盐">
+      </div>
+      <div class="product-body">
+        <h3>自贡井盐</h3>
+        <p>两千年的制盐史，沉淀出中国最好的井盐。深埋地下的天然卤水，经古法熬制成洁白晶盐，富含微量元素，是自贡一切风味的底色。</p>
+        <span class="product-tag">地理标志</span>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div class="product-img">
+        <img src="assets/img-product-4.jpg" alt="自贡彩灯">
+      </div>
+      <div class="product-body">
+        <h3>自贡彩灯</h3>
+        <p>从竹篾扎骨架到丝绸裱糊，从手工彩绘到LED编程，一盏自贡彩灯凝聚百道工序。这门手艺已走向世界，但根永远在盐都。</p>
+        <span class="product-tag">非遗工艺</span>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div class="product-img">
+        <img src="assets/img-product-5.jpg" alt="火边子牛肉">
+      </div>
+      <div class="product-body">
+        <h3>火边子牛肉</h3>
+        <p>薄如纸、细如丝，入口即化。精选牛肉沿纹理片成极薄片，以盐和香料腌制后风干烤制，是自贡人待客的至高礼遇。</p>
+        <span class="product-tag">传统名产</span>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div class="product-img">
+        <img src="assets/img-product-6.jpg" alt="龚扇">
+      </div>
+      <div class="product-body">
+        <h3>龚扇</h3>
+        <p>自贡竹丝扇的巅峰之作，一把扇子需劈竹丝数千根，细如发丝、薄如蝉翼，扇面能透光。龚扇与蜀绣、蜀锦并称蜀中三绝。</p>
+        <span class="product-tag">非遗工艺</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 版块五：互动地图 ========== -->
+<section class="map-section" id="map">
+  <div class="section-header light">
+    <p class="section-tag">INTERACTIVE MAP</p>
+    <h2 class="section-title">互动地图</h2>
+    <p class="section-desc">点击标记，探索自贡的每一个角落</p>
+  </div>
+
+  <div class="map-container">
+    <div class="map-wrapper">
+      <img src="assets/img-map-bg.jpg" alt="自贡地图" class="map-bg">
+      
+      <!-- 地图标记点 -->
+      <div class="map-pin" data-info="燊海井" style="top:45%;left:38%;" data-desc="世界首口超千米深井，盐业活化石">
+        <div class="pin-dot"></div>
+        <div class="pin-pulse"></div>
+        <div class="pin-label">燊海井</div>
+      </div>
+
+      <div class="map-pin" data-info="恐龙博物馆" style="top:35%;left:52%;" data-desc="亚洲第一座恐龙专题博物馆，建在化石遗址之上">
+        <div class="pin-dot"></div>
+        <div class="pin-pulse"></div>
+        <div class="pin-label">恐龙博物馆</div>
+      </div>
+
+      <div class="map-pin" data-info="彩灯公园" style="top:55%;left:45%;" data-desc="自贡灯会主场馆，天下第一灯的诞生地">
+        <div class="pin-dot"></div>
+        <div class="pin-pulse"></div>
+        <div class="pin-label">彩灯公园</div>
+      </div>
+
+      <div class="map-pin" data-info="仙市古镇" style="top:62%;left:68%;" data-desc="千年盐运水驿，明清古建保存完好">
+        <div class="pin-dot"></div>
+        <div class="pin-pulse"></div>
+        <div class="pin-label">仙市古镇</div>
+      </div>
+
+      <div class="map-pin" data-info="盐业历史博物馆" style="top:50%;left:42%;" data-desc="西秦会馆内，全国唯一的盐业史专题博物馆">
+        <div class="pin-dot"></div>
+        <div class="pin-pulse"></div>
+        <div class="pin-label">盐业历史博物馆</div>
+      </div>
+
+      <div class="map-pin" data-info="荣县大佛" style="top:70%;left:25%;" data-desc="世界第一大释迦牟尼佛像，比乐山大佛更早开凿">
+        <div class="pin-dot"></div>
+        <div class="pin-pulse"></div>
+        <div class="pin-label">荣县大佛</div>
+      </div>
+    </div>
+
+    <!-- 地图信息弹窗 -->
+    <div class="map-popup" id="mapPopup">
+      <button class="popup-close" id="popupClose">&times;</button>
+      <h4 id="popupTitle"></h4>
+      <p id="popupDesc"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 页脚 ========== -->
+<footer class="footer">
+  <div class="footer-content">
+    <h2>自贡</h2>
+    <p>千年盐都 · 南国灯城 · 恐龙之乡</p>
+    <div class="footer-links">
+      <a href="#hero">印象首页</a>
+      <a href="#culture">文化解码</a>
+      <a href="#visit">探访实录</a>
+      <a href="#products">风物档案</a>
+      <a href="#map">互动地图</a>
+    </div>
+    <p class="footer-copy">&copy; 2026 自贡旅游 · 盐都灯城</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
